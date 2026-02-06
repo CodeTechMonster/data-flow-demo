@@ -1,0 +1,16 @@
+{
+  "source": "GitHub Repository",
+  "description": "Demo data for Vue + Spring Boot flow",
+  "users": [
+    {
+      "id": 1,
+      "name": "Dayoon",
+      "role": "Admin"
+    },
+    {
+      "id": 2,
+      "name": "Shahid",
+      "role": "User"
+    }
+  ]
+}
